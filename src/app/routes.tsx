@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createHashRouter } from "react-router";
 import { Login } from "./pages/Login";
 import { Dashboard } from "./pages/Dashboard";
 import { Sales } from "./pages/Sales";
@@ -12,7 +12,7 @@ import { AIPredictive } from "./pages/AIPredictive";
 import { TechnicalFlowDiagram } from "./pages/TechnicalFlowDiagram";
 import { NavigationMap } from "./pages/NavigationMap";
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   {
     path: "/",
     Component: Login,
